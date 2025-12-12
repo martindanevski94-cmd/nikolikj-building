@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>За нас – Nikolikj Building DS</title>
+
+    <link href="styles.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header header-hero">
+
+    <!-- LOGO -->
+    <a href="index.html" class="header-logo">
+        <img src="images/logo.png" alt="NIKOLIKJ BUILDING DS">
+    </a>
+
+    <!-- HAMBURGER -->
+    <div class="mobile-menu-btn" onclick="toggleMenu()">
+        ☰
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link mk">Дома</a>
+        <a href="about.html" class="nav-link mk">За нас</a>
+        <a href="gallery.html" class="nav-link mk">Галерија</a>
+        <a href="contact.html" class="nav-link mk">Контакт</a>
+
+        <a href="index.html" class="nav-link en hidden">Home</a>
+        <a href="about.html" class="nav-link en hidden">About</a>
+        <a href="gallery.html" class="nav-link en hidden">Gallery</a>
+        <a href="contact.html" class="nav-link en hidden">Contact</a>
+
+        <!-- MOBILE LANGUAGE SWITCH -->
+        <div class="mobile-lang">
+            <button onclick="setLanguage('mk')" class="flag-btn">
+                <img src="images/mk.svg" class="flag-icon"> MK
+            </button>
+            <button onclick="setLanguage('en')" class="flag-btn">
+                <img src="images/en.svg" class="flag-icon"> EN
+            </button>
+        </div>
+    </nav>
+
+    <!-- DESKTOP LANG -->
+    <div class="desktop-lang">
+        <button onclick="setLanguage('mk')" class="flag-btn"><img src="images/mk.svg" class="flag-icon"> MK</button>
+        <button onclick="setLanguage('en')" class="flag-btn"><img src="images/en.svg" class="flag-icon"> EN</button>
+    </div>
+
+</header>
+
+
+<!-- ABOUT PAGE -->
+<section class="about">
+
+    <h1 class="mk gold">За нас</h1>
+    <h1 class="en hidden gold">About Us</h1>
+
+    <p class="mk big-text">
+        Николиќ Билдинг ДС е компанија основана со јасна визија – да создава објекти со беспрекорен квалитет,
+        сигурност и долготрајност. Со повеќе од една деценија искуство во градежништвото, успеавме да изградиме
+        стабилен углед заснован на доверба, прецизност и професионален пристап во секој проект.
+    </p>
+
+    <p class="en hidden big-text">
+        Nikolikj Building DS was founded with a clear vision – to create structures built with outstanding quality,
+        durability, and reliability. With over a decade of experience in the construction industry, we have built a
+        strong reputation based on trust, precision, and professionalism in every project.
+    </p>
+
+
+    <h2 class="mk gold">Што нè издвојува?</h2>
+    <h2 class="en hidden gold">What makes us different?</h2>
+
+    <div class="why-grid">
+
+        <div class="why">
+            <span>🏆</span>
+            <p class="mk">Долгогодишно искуство во изградба и реновирање</p>
+            <p class="en hidden">Years of experience in construction and renovation</p>
+        </div>
+
+        <div class="why">
+            <span>🧱</span>
+            <p class="mk">Користење квалитетни материјали и модерни техники</p>
+            <p class="en hidden">Use of quality materials and modern techniques</p>
+        </div>
+
+        <div class="why">
+            <span>⏱️</span>
+            <p class="mk">Навремена и организирана изведба</p>
+            <p class="en hidden">On-time and well-organized execution</p>
+        </div>
+
+        <div class="why">
+            <span>✔️</span>
+            <p class="mk">Прецизност и внимание на детали</p>
+            <p class="en hidden">Precision and attention to detail</p>
+        </div>
+
+        <div class="why">
+            <span>🤝</span>
+            <p class="mk">Транспарентна комуникација со клиенти</p>
+            <p class="en hidden">Transparent communication with clients</p>
+        </div>
+
+        <div class="why">
+            <span>📈</span>
+            <p class="mk">Постојано подобрување и развој</p>
+            <p class="en hidden">Continuous improvement and development</p>
+        </div>
+
+    </div>
+
+
+    <h2 class="mk gold">Нашата мисија</h2>
+    <h2 class="en hidden gold">Our Mission</h2>
+
+    <p class="mk big-text">
+        Нашата мисија е да создадеме објекти кои го подигнуваат стандардот на живеење и работа, комбинирајќи
+        модерен дизајн, долговечност и функционалност. Секој проект го третираме како наш личен, со цел клиентите
+        да добијат решение со кое ќе бидат горди.
+    </p>
+
+    <p class="en hidden big-text">
+        Our mission is to create buildings that elevate living and working standards by combining modern design,
+        durability, and functionality. We treat every project as our own, ensuring clients receive results
+        they can be proud of.
+    </p>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-container">
+
+        <!-- COLUMN 1 – CONTACT -->
+        <div class="footer-column">
+            <h3 class="mk">Контакт</h3>
+            <h3 class="en hidden">Contact</h3>
+
+            <p>📍 Куманово, Македонија</p>
+            <p>📞 +389 71 234 567</p>
+            <p>✉️ nikolikj97@gmail.com</p>
+        </div>
+
+        <!-- COLUMN 2 – LOGO CENTER -->
+        <div class="footer-column footer-logo">
+            <img src="images/logo.png" alt="NIKOLIKJ BUILDING DS">
+        </div>
+
+        <!-- COLUMN 3 – QUICK LINKS -->
+        <div class="footer-column">
+            <h3 class="mk">Брзи линкови</h3>
+            <h3 class="en hidden">Quick Links</h3>
+
+            <a href="index.html" class="mk">Дома</a>
+            <a href="index.html" class="en hidden">Home</a>
+
+            <a href="about.html" class="mk">За нас</a>
+            <a href="about.html" class="en hidden">About us</a>
+
+            <a href="gallery.html" class="mk">Галерија</a>
+            <a href="gallery.html" class="en hidden">Gallery</a>
+
+            <a href="contact.html" class="mk">Контакт</a>
+            <a href="contact.html" class="en hidden">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p class="mk">© 2025 Николиќ Билдинг ДС. Сите права задржани.</p>
+        <p class="en hidden">© 2025 Nikolikj Building DS. All rights reserved.</p>
+    </div>
+</footer>
+
+
+
+</body>
+</html>

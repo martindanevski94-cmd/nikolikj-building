@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIKOLIKJ BUILDING DS</title>
+
+    <link href="styles.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- HEADER (TRANSPARENT ONLY ON HOME) -->
+<header class="main-header">
+
+    <!-- LOGO -->
+    <div class="header-logo">
+        <a href="index.html">
+            <img src="images/logo.png" alt="NIKOLIKJ BUILDING DS">
+        </a>
+    </div>
+
+    <!-- MOBILE MENU BUTTON -->
+    <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+
+    <!-- NAV -->
+    <nav id="navMenu" class="nav-menu">
+        <a href="index.html" class="nav-link mk">Дома</a>
+        <a href="about.html" class="nav-link mk">За нас</a>
+        <a href="gallery.html" class="nav-link mk">Галерија</a>
+        <a href="contact.html" class="nav-link mk">Контакт</a>
+
+        <a href="index.html" class="nav-link en hidden">Home</a>
+        <a href="about.html" class="nav-link en hidden">About</a>
+        <a href="gallery.html" class="nav-link en hidden">Gallery</a>
+        <a href="contact.html" class="nav-link en hidden">Contact</a>
+
+        <!-- MOBILE LANG -->
+        <div class="mobile-lang">
+            <button onclick="setLanguage('mk')" class="flag-btn">
+                <img src="images/mk.svg" class="flag-icon"> MK
+            </button>
+            <button onclick="setLanguage('en')" class="flag-btn">
+                <img src="images/en.svg" class="flag-icon"> EN
+            </button>
+        </div>
+    </nav>
+
+    <!-- DESKTOP LANG -->
+    <div class="desktop-lang">
+        <button onclick="setLanguage('mk')" class="flag-btn">
+            <img src="images/mk.svg" class="flag-icon"> MK
+        </button>
+        <button onclick="setLanguage('en')" class="flag-btn">
+            <img src="images/en.svg" class="flag-icon"> EN
+        </button>
+    </div>
+
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" style="background-image: url('images/hero.jpg');">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <h1 class="mk">Николиќ Билдинг ДС</h1>
+        <h1 class="en hidden">Nikolikj Building DS</h1>
+
+        <p class="mk">Доверба, квалитет и сигурност</p>
+        <p class="en hidden">Trust, quality & reliability</p>
+
+        <a href="contact.html" class="hero-btn mk">Барај понуда</a>
+        <a href="contact.html" class="hero-btn en hidden">Request quote</a>
+    </div>
+</section>
+
+
+<!-- SERVICES -->
+<section class="services">
+    <h2 class="mk">Наши услуги</h2>
+    <h2 class="en hidden">Our Services</h2>
+
+    <div class="service-grid">
+
+        <div class="service-box">
+            <div class="icon">🏗️</div>
+            <h3 class="mk">Изградба на објекти</h3>
+            <h3 class="en hidden">Construction</h3>
+        </div>
+
+        <div class="service-box">
+            <div class="icon">🛠️</div>
+            <h3 class="mk">Реновирање</h3>
+            <h3 class="en hidden">Renovation</h3>
+        </div>
+
+        <div class="service-box">
+            <div class="icon">🎨</div>
+            <h3 class="mk">Завршни работи</h3>
+            <h3 class="en hidden">Finishing Works</h3>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- GALLERY PREVIEW -->
+<section class="preview">
+    <h2 class="mk">Галерија</h2>
+    <h2 class="en hidden">Gallery</h2>
+
+    <div class="preview-grid">
+        <img src="images/1.jpg">
+        <img src="images/2.jpg">
+        <img src="images/3.jpg">
+    </div>
+
+    <a href="gallery.html" class="btn mk">Види повеќе</a>
+    <a href="gallery.html" class="btn en hidden">View more</a>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-container">
+
+        <!-- COLUMN 1 – CONTACT -->
+        <div class="footer-column">
+            <h3 class="mk">Контакт</h3>
+            <h3 class="en hidden">Contact</h3>
+
+            <p>📍 Куманово, Македонија</p>
+            <p>📞 +389 71 234 567</p>
+            <p>✉️ nikolikj97@gmail.com</p>
+        </div>
+
+        <!-- COLUMN 2 – LOGO CENTER -->
+        <div class="footer-column footer-logo">
+            <img src="images/logo.png" alt="NIKOLIKJ BUILDING DS">
+        </div>
+
+        <!-- COLUMN 3 – QUICK LINKS -->
+        <div class="footer-column">
+            <h3 class="mk">Брзи линкови</h3>
+            <h3 class="en hidden">Quick Links</h3>
+
+            <a href="index.html" class="mk">Дома</a>
+            <a href="index.html" class="en hidden">Home</a>
+
+            <a href="about.html" class="mk">За нас</a>
+            <a href="about.html" class="en hidden">About us</a>
+
+            <a href="gallery.html" class="mk">Галерија</a>
+            <a href="gallery.html" class="en hidden">Gallery</a>
+
+            <a href="contact.html" class="mk">Контакт</a>
+            <a href="contact.html" class="en hidden">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p class="mk">© 2025 Николиќ Билдинг ДС. Сите права задржани.</p>
+        <p class="en hidden">© 2025 Nikolikj Building DS. All rights reserved.</p>
+    </div>
+</footer>
+
+
+</body>
+</html>
